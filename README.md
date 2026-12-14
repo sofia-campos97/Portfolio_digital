@@ -66,3 +66,6 @@ Não é necessário qualquer instalação.
 
 ## Estado do projecto
 Projeto em desenvolvimento. Os conteúdos das secções projetos web e colaborações entre projetos poderão ser ampliados no futuro.
+
+## Atualizações
+Atualização de nome de pasta CSS de maiusculas para minusculas.
