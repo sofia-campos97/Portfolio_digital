@@ -1,0 +1,1 @@
+console.log("Campanha da", nomeLoja);

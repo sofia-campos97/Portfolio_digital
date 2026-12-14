@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="pt-PT">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="css/estilos.css">
+    <title>Catálogo:</title>
+
+</head>
+
+<body>
+    <nav>
+        <a href="index.html">Voltar à pagina inicial</a>
+    </nav>
+
+    <main>
+        <h1>O meu catálogo</h1>
+        <nav aria-label="Categorias do catálogo">
+            <p>Escolhe uma categoria:</p>
+            <ul>
+                <ul class="categorias">
+                    <li><a href="#posters">Posters</a></li>
+                    <li><a href="#chaveiros">Chaveiros</a></li>
+                </ul>
+        </nav>
+
+        <form method="get">
+            <label for="pesquisa">Pesquisar produtos</label>
+            <input type="search" id="pesquisa" name="pesquisa">
+            <label for="filtro-categoria">Categoria</label>
+            <select id="filtro-categoria" name="categoria">
+                <option value="todas">Todas as categorias</option>
+                <option value="posters">Posters</option>
+                <option value="chaveiros">Chaveiros</option>
+            </select>
+            <button type="submit">Testar critérios</button>
+        </form>
+
+        <section>
+            <h2 id="posters">Posters</h2>
+            <div class="grelha-produtos">
+
+
+                <section class="produto">
+                    <h3>Pokémon - Poster</h3>
+                    <img src="imagens/pokemon.png" alt="exemplo de poster pokemon" width="500" height="400">
+                    <dl>
+                        <dt>Tamanho A4</dt>
+                        <dd>21 x 29.7 cm</dd>
+                        <dt>Incluí</dt>
+                        <dd>Uma personagem à tua escolha</dd>
+                        <dd>Um pokemon à tua escolha</dd>
+                    </dl>
+                    <p>Illustração personalizada </p>
+                    <p class="preco">Preço: 35€</p>
+                </section>
+
+
+
+                <section class="produto">
+                    <h3 id="postergi">Genshin Impact - Poster</h3>
+                    <img src="imagens/tsaritsa.png" alt="poster tsaritsa genshin" width="450" height="500">
+
+                    <dl>
+                        <dt>Tamanho A4</dt>
+                        <dd>21 x 29.7 cm</dd>
+                    </dl>
+                    <p>Tsaritsa</p>
+                    <p class="preco">Preço: 30€</p>
+                </section>
+
+
+                <section class="produto">
+                    <h3 id="poster">Poster 1 personagem</h3>
+                    <img src="imagens/singleposter.png" alt="poster de uma personagem" width="450" height="500">
+
+                    <dl>
+                        <dt>Tamanho A4</dt>
+                        <dd>21 x 29.7 cm</dd>
+                    </dl>
+                    <p>Personagem à tua escolha + fundo personalizado</p>
+                    <p class="preco">Preço: 45€</p>
+                </section>
+            </div>
+
+
+        </section>
+
+        <section>
+            <h2 id="chaveiros">Chaveiros</h2>
+            <div class="grelha-produtos">
+
+                <section class="produto">
+                    <h3>Kpop demon hunters</h3>
+
+                    <p>Rumi</p>
+                    <p class="preco">Preço: 4.50€</p>
+                    <dl>
+                        <dt>Técnica usada</dt>
+                        <dd>Acrílico</dd>
+                        <dt>Tamanho</dt>
+                        <dd>5.08 cm</dd>
+                    </dl>
+                    <p><strong>Produto esgotado</strong></p>
+
+                    <form class="pesquisa-catalogo" action="catalogo.html" method="get">
+                        <div class="campo">
+                            <p><strong>Pedido de reposição do produto:</strong></p>
+                            <label for="qtd-kpop">
+                                Nome
+                            </label>
+
+                            <label>
+                                <input type="text" name="mensagem" placeholder="Insira o seu nome" required>
+                            </label>
+                            <input type="number" id="qtd-kpop" name="quantidade" min="1" step="1" required>
+
+                        </div>
+                        <button type="submit">Submeter</button>
+                    </form>
+                </section>
+
+
+                <section class="produto">
+                    <h3 id="genshin">Chaveiro Genshin Impact</h3>
+                    <img src="imagens/odette.png" alt="keychain odette" width="150" height="200">
+                    <img src="imagens/vodya.png" alt="keychain vodya" width="200" height="200">
+                    <img src="imagens/mitya.png" alt="keychain mitya" width="200" height="200">
+                    <img src="imagens/vesna.png" alt="keychain vesna" width="200" height="200">
+
+                    <dl>
+                        <dt>Personagens:</dt>
+                        <dd>Odette, Vodyanitsa, Vesna ou Mitya</dd>
+                        <dt>Técnica usada</dt>
+                        <dd>Acrílico</dd>
+                        <dt>Tamanho</dt>
+                        <dd>5.08 cm</dd>
+
+                    </dl>
+
+                    <form class="pesquisa-catalogo" action="catalogo.html" method="get">
+                        <div class="campo">
+                            <label for="qtd-genshin">
+                                Quantidade do Chaveiro Genshin Impact
+                            </label>
+                            <label for="filtro-quantidade">Quantidade</label>
+                            <select id="filtro-quantidade" name="quantidade">
+                                <option value="1">1</option>
+                                <option value="2">2</option>
+                                <option value="3">3</option>
+                                <option value="4">4</option>
+                            </select>
+                            <button type="submit">Testar quantidade</button>
+
+
+                        </div>
+
+
+                    </form>
+                    <p class="preco">Preço: 5.60 €</p>
+                </section>
+
+
+                <section class="produto">
+                    <h3> Chaveiro 2 personagens</h3>
+                    <img src="imagens/couple.png" alt="chaveiro de duas personagens" width="200" height="200">
+                    <p> Dois personagens à tua escolha</p>
+                    <dl>
+                        <dt>Técnica usada</dt>
+                        <dd>Acrílico</dd>
+                        <dt>Tamanho</dt>
+                        <dd>5.08 cm</dd>
+                    </dl>
+                    <p class="preco">Preço: 10.00€</p>
+                </section>
+
+
+                <section class="produto">
+                    <h3 id="single"> Chaveiro 1 personagem</h3>
+                    <img src="imagens/single.png" alt="chaveiro de uma personagem" width="150" height="200">
+                    <p> Uma personagem à tua escolha. Estilo detalhado</p>
+                    <dl>
+                        <dt>Técnica usada</dt>
+                        <dd>Acrílico</dd>
+                        <dt>Tamanho</dt>
+                        <dd>5.08 cm</dd>
+                        <p class="preco">Preço: 15.00€</p>
+                    </dl>
+                    <p> Escolhe entre Chaveiro 1 personagem ou Chaveiro genshin impact:</p>
+                    <a href="comparar.html">Comparar produtos</a>
+                </section>
+            </div>
+
+
+
+        </section>
+
+
+        <section>
+            <h2>Guia de escolha</h2>
+            <details>
+                <summary>
+                    Quero uma ilustração de mim e o meu pokemon favorito,
+                    o que recomenda?
+                </summary>
+                <p> O poster personalizado de pokemon visto que poderá pedir a sua própria
+                    ilustração.
+                </p>
+            </details>
+
+            <details>
+                <summary>
+                    Quero um chaveiro de personagens específico, o que recomenda?
+                </summary>
+                <p> O chaveiro de 1 personagem ou o de 2 personagens visto que poderás escolher os
+                    personagens que preferes.
+                </p>
+            </details>
+
+        </section>
+    </main>
+
+</body>
+
+</html>
